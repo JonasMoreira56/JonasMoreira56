@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Olá, me chamo Jonas Moreira Barbosa, tenho 22 anos e sou natural de Itacoatiara - Amazonas. Atualmente, estou cursando Sistemas de Informação na UFAM. Sou apaixonado por tecnologia e instusiasta da Robótica, compartilho um pouco dos meus projetos pelo meu Instagram, com o perfil chamado "[dev.jonas_](https://www.instagram.com/dev.jonas_)".
+Olá, me chamo Jonas Moreira, tenho 23 anos e sou natural de Itacoatiara - Amazonas. Atualmente, estou cursando Sistemas de Informação na UFAM. Sou apaixonado por tecnologia e instusiasta da Robótica, compartilho um pouco dos meus projetos pelo IInstagram "[dev.jonas_](https://www.instagram.com/dev.jonas_)".
 
 ---
 <p align="left">

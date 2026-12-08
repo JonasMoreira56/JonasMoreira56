@@ -1,155 +1,47 @@
-# 👨‍💻 Jonas Moreira
+# Jonas Moreira
 
-**`Desenvolvedor FullStack`**
+**Desenvolvedor Full-Stack • Engenharia de Dados & Automação • Robótica Autônoma**
 
-Olá, me chamo Jonas Moreira, tenho 23 anos e sou natural de Itacoatiara - Amazonas. Atualmente, estou cursando Sistemas de Informação na UFAM. Sou apaixonado por tecnologia e instusiasta da Robótica, compartilho um pouco dos meus projetos pelo IInstagram "[dev.jonas_](https://www.instagram.com/dev.jonas_)".
+Itacoatiara, AM — Brasil | [LinkedIn](https://www.linkedin.com/in/jonas-moreira28) | [Currículo Lattes](http://lattes.cnpq.br/2292218749743123)
 
 ---
+
+### Resumo Profissional
+
+Desenvolvedor e profissional de TI com atuação na construção de sistemas web, pipelines de dados, automação de processos corporativos e infraestrutura de redes. Graduando em **Sistemas de Informação (UFAM)**, com pesquisa aplicada em robótica móvel autônoma e visão computacional.
+
+* **Engenharia de Software & Dados:** Desenvolvimento de APIs REST, sistemas de informação geográfica (SIG) e rotinas de ETL/validação de dados com Python e PostgreSQL.
+* **Infraestrutura & Operações:** Gestão de ambientes Linux/Windows Server, redes corporativas, segmentação VLAN e integração de sistemas de controle e ERP.
+* **Robótica & Visão Computacional:** Desenvolvimento de arquiteturas de navegação autônoma e detecção de objetos em tempo real utilizando ROS 2, Gazebo e YOLOv8.
+
+---
+
+### Stack Principal
+
+* **Linguagens:** Python, PHP, TypeScript, JavaScript, C++, SQL, Kotlin
+* **Backend & Frameworks:** FastAPI, Flask, Pandas, SQLAlchemy, Bootstrap
+* **Bancos de Dados:** PostgreSQL, MySQL, Firebase
+* **Robótica & IA:** ROS 2 (Jazzy/Humble), Gazebo Harmonic, YOLOv8, OpenCV
+* **Infraestrutura & DevOps:** Linux, Docker, Git/GitHub, MikroTik RouterOS, Nginx
+
+---
+
+### Projetos Selecionados
+
+* **Sistemas SIG & Gestão de Inventário (BioFlor)**  
+  Arquitetura de plataforma web e banco de dados PostgreSQL para rastreabilidade operacional, controle de coordenadas UTM e sincronização com coleta de dados em campo.
+* **Navegação Autônoma com ROS 2 e YOLOv8 (Pesquisa / TCC)**  
+  Sistema de navegação e desvio de obstáculos para robô móvel Pioneer P3-AT em ambientes simulados no Gazebo Harmonic, integrando sensores Lidar e inferência visual em GPU.
+* **Simulação e Controle de Dirigível Autônomo (`airship_controler`)**  
+  Pacote ROS 2 desenvolvido para simulação física, processamento de câmera embarcada e pouso autônomo baseado em marcadores visuais.
+* **Automação de Processos & Coleta de Dados**  
+  Ferramentas em Python para validação automatizada de planilhas complexas, geração de relatórios gerenciais e integração de dispositivos em rede local.
+
+---
+
+### Métricas do GitHub
+
 <p align="left">
-    <a href="https://www.linkedin.com/in/jonas-moreira28/">
-            <img 
-                alt="Linkedin" 
-                title="Linkedin" 
-                src="https://custom-icon-badges.demolab.com/github/stars/JonasMoreira56?color=236ad3&style=for-the-badge&labelColor=236ad3&logo=linkedin&label=Linkedin"
-            />
-        </a>
-    <a href="https://github.com/JonasMoreira56?tab=stars">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/JonasMoreira56?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/JonasMoreira56?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/JonasMoreira56?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
-
-
-### 🤖 Linguagens e Tecnologias
-
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Bootstrap"
-    title="Bootstrap" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="PHP" 
-    title="PHP"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="android" 
-    title="android"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg"
-/>
-<img 
-    align="left" 
-    alt="Gazebo" 
-    title="Gazebo"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gazebo/gazebo-original-wordmark.svg"
-/>
-<img 
-    align="left" 
-    alt="ROS" 
-    title="ROS2"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ros/ros-original-wordmark.svg"
-/>
-<img 
-    align="left" 
-    alt="mysql" 
-    title="mysql"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg"
-/>
-<img 
-    align="left" 
-    alt="firebase" 
-    title="mysfirebaseql"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original-wordmark.svg"
-/>
-<br/>
-<br/>
-
-### 📊 Estatísticas
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=JonasMoreira56&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=JonasMoreira56&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
+  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=JonasMoreira56&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JonasMoreira56&layout=compact&langs_count=6&theme=github_dark&hide_border=true" alt="Top Languages" />
 </p>

@@ -1,6 +1,6 @@
 # Jonas Moreira
 
-**Desenvolvedor Full-Stack • Engenharia de Dados & Automação • Robótica Autônoma**
+**Desenvolvedor Full-Stack • ERP & Automação • Robótica Autônoma**
 
 Itacoatiara, AM — Brasil | [LinkedIn](https://www.linkedin.com/in/jonas-moreira28) | [Currículo Lattes](http://lattes.cnpq.br/2292218749743123)
 

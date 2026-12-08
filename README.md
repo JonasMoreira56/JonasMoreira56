@@ -11,7 +11,7 @@ Itacoatiara, AM — Brasil | [LinkedIn](https://www.linkedin.com/in/jonas-moreir
 Desenvolvedor e profissional de TI com atuação na construção de sistemas web, pipelines de dados, automação de processos corporativos e infraestrutura de redes. Graduando em **Sistemas de Informação (UFAM)**, com pesquisa aplicada em robótica móvel autônoma e visão computacional.
 
 * **Engenharia de Software & Dados:** Desenvolvimento de APIs REST, sistemas de informação geográfica (SIG) e rotinas de ETL/validação de dados com Python e PostgreSQL.
-* **Infraestrutura & Operações:** Gestão de ambientes Linux/Windows Server, redes corporativas, segmentação VLAN e integração de sistemas de controle e ERP.
+* **Infraestrutura & Operações:** Gestão de ambientes Linux/Windows Server, redes corporativas, segmentação VLAN e integração de sistemas de controle e ERP (TOTVS Protheus).
 * **Robótica & Visão Computacional:** Desenvolvimento de arquiteturas de navegação autônoma e detecção de objetos em tempo real utilizando ROS 2, Gazebo e YOLOv8.
 
 ---

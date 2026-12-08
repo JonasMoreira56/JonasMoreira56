@@ -36,12 +36,3 @@ Desenvolvedor e profissional de TI com atuação na construção de sistemas web
   Pacote ROS 2 desenvolvido para simulação física, processamento de câmera embarcada e pouso autônomo baseado em marcadores visuais.
 * **Automação de Processos & Coleta de Dados**  
   Ferramentas em Python para validação automatizada de planilhas complexas, geração de relatórios gerenciais e integração de dispositivos em rede local.
-
----
-
-### Métricas do GitHub
-
-<p align="left">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=JonasMoreira56&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JonasMoreira56&layout=compact&langs_count=6&theme=github_dark&hide_border=true" alt="Top Languages" />
-</p>
